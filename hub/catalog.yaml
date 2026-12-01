@@ -1,0 +1,84 @@
+name: The-Atalaya-Network/.github
+role: hub
+tracks_project_contents: false
+org: The-Atalaya-Network
+projects:
+  - id: hub
+    repo: https://github.com/The-Atalaya-Network/.github
+    family: hub
+    status: created
+    stage: active
+    stack: Markdown, Mermaid, YAML
+    purpose: Org profile and hub. Public profile README with the architecture map; hub/ holds the catalog, relations, accepted decisions and conversation records.
+  - id: insitu
+    folder: insitu.atalaya.network
+    repo: https://github.com/The-Atalaya-Network/insitu
+    family: bogota
+    status: created
+    stage: scaffold
+    stack: Grasshopper, Rhino 8, Heron (planned)
+    purpose: Local Rhino 8 + Grasshopper recipe for one Bogotá UPZ. Heron adapts GIS. Insitu owns city meaning.
+  - id: mensura
+    folder: mensura.atalaya.network
+    repo: https://github.com/The-Atalaya-Network/mensura
+    family: bogota
+    status: created
+    stage: scaffold
+    stack: Markdown contracts; Urbano or Decoding Spaces later
+    purpose: One declared input package in, one declared metric package out. No database and no second key system.
+  - id: bogota-postgis
+    folder: bogota-postgis.atalaya.network
+    repo: https://github.com/The-Atalaya-Network/bogota-postgis
+    family: bogota
+    status: created
+    stage: scaffold
+    stack: PostgreSQL/PostGIS, GDAL, Docker Compose (planned)
+    purpose: Open spatial data, stable keys, GDAL reprojection, per-UPZ export. No QGIS.
+  - id: bogota-observe
+    folder: bogota-observe.atalaya.network
+    repo: https://github.com/The-Atalaya-Network/bogota-observe
+    family: bogota
+    status: created
+    stage: scaffold
+    stack: Markdown contracts only
+    purpose: Per-source contracts for listing and places data. v1 implements no adapter.
+  - id: cimbra
+    repo: https://github.com/The-Atalaya-Network/Cimbra
+    family: aec-tooling
+    status: created
+    stage: released
+    version: 0.4.6
+    stack: Rust, Tauri v2, TypeScript, Vite
+    purpose: Desktop/CLI scaffolder for AEC repositories. Materializes templates and configures Git, DVC, Google Drive remotes, GitHub publishing, and G-Loom-ready Grasshopper folders.
+  - id: g-loom
+    repo: https://github.com/The-Atalaya-Network/G-Loom
+    family: aec-tooling
+    status: created
+    stage: active
+    version: 0.2.1
+    stack: C#, .NET 7, Grasshopper/Rhino 8, system Git
+    purpose: Version control for Grasshopper definitions. Commits, branches, tags, restoration, visual diffs and remotes over the parametric recipe rather than large geometry files.
+  - id: rir
+    repo: https://github.com/The-Atalaya-Network/rir.atalaya.network
+    family: aec-tooling
+    status: created
+    stage: active
+    upstream: https://github.com/mcneel/rhino.inside-revit
+    stack: C#, C++, .NET Framework 4.8.1 / .NET 8 / .NET 10, WPF, WiX
+    purpose: Fork of Rhino.Inside.Revit. Embeds Rhino/Grasshopper inside Revit and adds Atalaya-specific components such as tracked New Family File.
+  - id: portal
+    repo: https://github.com/The-Atalaya-Network/Portal
+    family: aec-tooling
+    status: created
+    stage: released
+    version: 0.5.2
+    upstream: https://github.com/sean1832/Portal
+    stack: C#, .NET Framework 4.8, Rhino/Grasshopper 7.13+
+    purpose: Grasshopper IPC plugin. Exchanges text, JSON, geometry, materials, lights and camera data with external processes over UDP, WebSockets, named pipes, memory-mapped files or local files.
+  - id: co-nexa
+    repo: https://github.com/The-Atalaya-Network/Co-Nexa
+    family: co-nexa
+    status: created
+    stage: active
+    stack: Python, JSON artifacts, optional PostgreSQL/JSONB
+    purpose: Evidence-backed Colombian building-material catalog connecting supplier observations to reviewed Revit materials, wall types, quantities and dated cost estimates.

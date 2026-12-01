@@ -1,0 +1,45 @@
+shared_schema: false
+join: published_keys_only
+keys:
+  - codigo_predial
+  - chip
+  - upz_code
+  - lot_geometry
+flows:
+  - from: bogota-postgis
+    to: [insitu, mensura]
+    artifact: per-UPZ GeoPackage, plus a clipped terrain raster when the recipe needs terrain
+  - from: mensura
+    to: [insitu]
+    artifact: one metric table per run
+  - from: insitu
+    to: []
+    artifact: massing, terrain mesh, manifest (UPZ code, source ids, CRS, vertical datum, height rule)
+  - from: bogota-observe
+    to: []
+    note: May store the same keys. One database per source. Never write commercial pages or API payloads into bogota-postgis.
+later:
+  - postgres_fdw reads across databases only after a real key table exists
+org_flows:
+  # Org-level tooling edges. These are looser than the Bogotá contracts above:
+  # solid arrows are implemented, notes mark conceptual or planned integration.
+  - from: cimbra
+    to: [g-loom]
+    artifact: scaffolded project repos with G-Loom-ready Grasshopper folders, Git and DVC setup
+    implemented: true
+  - from: rir
+    to: [g-loom]
+    note: Hosts Rhino/Grasshopper inside Revit; G-Loom can version recipes that drive Revit through it. Conceptual, no package dependency.
+    implemented: false
+  - from: portal
+    to: []
+    note: Standalone IPC plugin for Grasshopper definitions. No org-sibling integration declared yet.
+    implemented: false
+  - from: co-nexa
+    to: [rir]
+    note: Native Revit adapter for reviewed materials is planned, not implemented. RiR is currently a research reference.
+    implemented: false
+  - from: hub
+    to: [insitu, mensura, bogota-postgis, bogota-observe, cimbra, g-loom, rir, portal, co-nexa]
+    artifact: catalog and relations only; the hub stores no project code or data
+    implemented: true

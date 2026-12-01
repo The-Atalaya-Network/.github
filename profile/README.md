@@ -2,7 +2,7 @@
 
 Open urban data and parametric AEC tooling — from Bogotá city data to version-controlled Grasshopper definitions and Revit-integrated material catalogs.
 
-> **Canonical map & catalog:** [atalaya.network](https://github.com/The-Atalaya-Network/atalaya.network) (hub repo: catalog, relations, decision records). This profile mirrors it.
+> **This repo is the org hub.** The map below is canonical. Machine-readable catalog, relations, decision records and conversation summaries live in [`hub/`](https://github.com/The-Atalaya-Network/.github/tree/main/hub).
 > **Status & roadmap:** [Atalaya Network project board](https://github.com/orgs/The-Atalaya-Network/projects)
 
 ## Architecture map
@@ -33,7 +33,7 @@ flowchart LR
   CN["Co-Nexa<br>supplier catalog → Revit materials"]
   CN -.->|planned Revit adapter| RIR
 
-  HUB["atalaya.network<br>hub, catalog, decisions"]
+  HUB[".github<br>org profile + hub"]
   HUB -.->|catalogs| Bogota
   HUB -.->|catalogs| AEC
   HUB -.->|catalogs| CN
@@ -71,4 +71,4 @@ Solid arrows are implemented flows; dotted arrows are conceptual or planned inte
 
 | Repository | Purpose |
 | --- | --- |
-| [atalaya.network](https://github.com/The-Atalaya-Network/atalaya.network) | Org index: repo catalog, relations, accepted decisions. The source of truth for this map. |
+| [.github](https://github.com/The-Atalaya-Network/.github) | This org profile + hub. [`hub/catalog.yaml`](https://github.com/The-Atalaya-Network/.github/blob/main/hub/catalog.yaml) lists every repo; [`hub/relations.yaml`](https://github.com/The-Atalaya-Network/.github/blob/main/hub/relations.yaml) records how they meet; [`hub/decisions/`](https://github.com/The-Atalaya-Network/.github/tree/main/hub/decisions) and [`hub/conversations/`](https://github.com/The-Atalaya-Network/.github/tree/main/hub/conversations) keep the decision history. |
