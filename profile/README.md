@@ -14,7 +14,6 @@ flowchart LR
     BO["bogota-observe<br>commercial source contracts"]
     ME["mensura<br>metric packages"]
     IN["insitu<br>urban analysis + modelling<br>Rhino 9 / Grasshopper"]
-    BP -->|GeoPackage per UPZ| IN
     BP -->|GeoPackage per UPZ| ME
     ME -->|metric table| IN
     BO -.->|published keys only| BP
@@ -39,7 +38,7 @@ flowchart LR
   HUB -.->|catalogs| CN
 ```
 
-Solid arrows are implemented flows; dotted arrows are conceptual or planned integrations. Within the Bogotá system the only joins are the published keys (código predial, CHIP, UPZ code, lot geometry) and the per-UPZ GeoPackage export — no shared schema, no monorepo.
+Solid arrows are implemented flows; dotted arrows are conceptual or planned integrations. Within the Bogotá system the only joins are the published keys (código predial, CHIP, UPZ code, lot geometry) and the per-UPZ GeoPackage export — no shared schema, no monorepo. Insitu builds its own data with its own pipeline and does not consume the `bogota-postgis` export.
 
 ## Repositories
 
