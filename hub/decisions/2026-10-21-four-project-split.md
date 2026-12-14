@@ -2,7 +2,7 @@
 
 Date: 2026-10-21
 
-Status: accepted
+Status: accepted (the Insitu decision is superseded by [2026-12-14-insitu-pivot](2026-12-14-insitu-pivot.md))
 
 ## Decisions
 

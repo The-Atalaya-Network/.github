@@ -14,7 +14,7 @@ flows:
     artifact: one metric table per run
   - from: insitu
     to: []
-    artifact: massing, terrain mesh, manifest (UPZ code, source ids, CRS, vertical datum, height rule)
+    artifact: 3D city model (LOD1 massing, terrain mesh) and a manifest (area, source ids, CRS, vertical datum, height rule)
   - from: bogota-observe
     to: []
     note: May store the same keys. One database per source. Never write commercial pages or API payloads into bogota-postgis.

@@ -12,12 +12,12 @@ projects:
     purpose: Org profile and hub. Public profile README with the architecture map; hub/ holds the catalog, relations, accepted decisions and conversation records.
   - id: insitu
     folder: insitu.atalaya.network
-    repo: https://github.com/The-Atalaya-Network/insitu
+    repo: https://github.com/The-Atalaya-Network/insitu.atalaya.network
     family: bogota
     status: created
     stage: scaffold
-    stack: Grasshopper, Rhino 8, Heron (planned)
-    purpose: Local Rhino 8 + Grasshopper recipe for one Bogotá UPZ. Heron adapts GIS. Insitu owns city meaning.
+    stack: Rhino 9, Grasshopper 1 & 2, Hops, Rust core, C#, Python (proposed)
+    purpose: Urban analysis and modelling for architects and urbanists. Current focus is 3D city models of Bogotá from GIS data; analyses, what-if scenarios and simulation later. Pivoted 2026-12-14.
   - id: mensura
     folder: mensura.atalaya.network
     repo: https://github.com/The-Atalaya-Network/mensura

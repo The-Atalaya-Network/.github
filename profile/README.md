@@ -13,7 +13,7 @@ flowchart LR
     BP["bogota-postgis<br>open spatial data + per-UPZ export"]
     BO["bogota-observe<br>commercial source contracts"]
     ME["mensura<br>metric packages"]
-    IN["insitu<br>Rhino/Grasshopper UPZ model"]
+    IN["insitu<br>urban analysis + modelling<br>Rhino 9 / Grasshopper"]
     BP -->|GeoPackage per UPZ| IN
     BP -->|GeoPackage per UPZ| ME
     ME -->|metric table| IN
@@ -50,7 +50,7 @@ Solid arrows are implemented flows; dotted arrows are conceptual or planned inte
 | [bogota-postgis](https://github.com/The-Atalaya-Network/bogota-postgis) | Open spatial data, stable keys, GDAL reprojection, per-UPZ export | Scaffold |
 | [bogota-observe](https://github.com/The-Atalaya-Network/bogota-observe) | Per-source contracts for listing and places data; isolated per-source databases | Scaffold |
 | [mensura](https://github.com/The-Atalaya-Network/mensura) | One declared input package in, one metric package out | Scaffold |
-| [insitu](https://github.com/The-Atalaya-Network/insitu) | Local Rhino 8 + Grasshopper recipe modeling one Bogotá UPZ | Scaffold |
+| [insitu](https://github.com/The-Atalaya-Network/insitu.atalaya.network) | Urban analysis and modelling for Rhino 9 and Grasshopper 1 & 2 — 3D city models from GIS data, starting with Bogotá | Scaffold |
 
 ### AEC / Grasshopper tooling
 
